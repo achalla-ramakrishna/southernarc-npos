@@ -5,7 +5,7 @@ rule check, API check, partner comparison), the evidence it used, and how it ide
 """
 import json, os
 from datetime import datetime
-from agents import completeness, difference, rules, contract, failure, testcases
+from agents import completeness, consistency, difference, rules, contract, failure, testcases
 from agents.mask import mask
 
 BUSINESS_NAME = {"do": "direct onboarding", "cf": "convenience finance"}
@@ -29,6 +29,7 @@ def review(brd_text: str, business: str, key: str, risk_cases: str = None) -> di
         "rule_tests": risk_results,
         "risk_cases_file": risk_cases,
         "contract": contract.run(profile),
+        "consistency": consistency.run(profile),
         "failure_cases": failure.run(masked),
         "test_cases": testcases.run(profile),
     }
@@ -102,7 +103,11 @@ def build_findings(r: dict) -> list:
                       f"API agent compared the fields used in the extracted rules with the partner's field list; '{fld}' is used by a rule "
                       "but is not sent and is not something Northern Arc fetches itself.",
                       f"Where does '{fld}' come from for the rule check?"))
-    # 6. Difference agent (plain code)
+    # 6. Program consistency agent (plain code)
+    for c in r.get("consistency", []):
+        out.append(_f("Consistency", c["check"], c["severity"], c["owner"], c["finding"], "",
+                      f'{c["how_identified"]} Business rule: {c["rule"]}.', c["question"]))
+    # 7. Difference agent (plain code)
     d = r["difference"] or {}
     for s in d.get("missing_stages", []):
         out.append(_f("Difference", "DIF-02", "medium", "tech", f"Stage '{s}' missing compared with {d['closest_partner']}", "",

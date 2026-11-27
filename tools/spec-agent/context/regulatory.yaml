@@ -1,0 +1,6 @@
+# Central values the consistency checks use. Confirm each with Northern Arc compliance before relying on it.
+dlg_cap_percent: 5            # DLG cover cap as % of the covered portfolio (BR-01.04-01)
+allowed_dlg_forms: [cash deposit, fixed deposit with lien, bank guarantee]   # BR-01.04-02
+min_retention_percent: 10     # minimum share each co-lender retains (BR-01.03-01) - confirm against current directions
+cooling_off_min_days: 3       # look-up period for tenures of 7 days or more (BR-01.02-03)
+cooling_off_min_days_short: 1 # for tenures under 7 days

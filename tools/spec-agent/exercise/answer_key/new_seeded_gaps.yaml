@@ -1,66 +1,43 @@
 N1-maple-finserv:
-  - id: N1-G1
-    gap: "Credit rules conflict: score at least 720, but thin-file below 700 allowed up to 50,000; 700-719 undefined"
-    expected_checks: [EXT, RUL-01, RUL-03, DO-02]
-  - id: N1-G2
-    gap: "KYC 'as per norms' is vague: no method, owner or evidence"
-    expected_checks: [DO-04]
-  - id: N1-G3
-    gap: Field names not standard (applicant_name, salary, acc_no) and tenure not sent
-    expected_checks: [API-01]
-  - id: N1-G4
-    gap: Write-off rule uses data that is neither sent nor stated as fetched
-    expected_checks: [RUL-04, DO-02]
-  - id: N1-G5
-    gap: No KFS, consent, cooling-off or grievance details
-    expected_checks: [COMP-01, COMP-02, COMP-03, COMP-04]
-  - id: N1-G6
-    gap: No volumes, request limit or failure handling; mandate stage missing though e-NACH is the repayment method
-    expected_checks: [DO-07, DO-09, L-01, L-06, DIF-02]
-  - id: N1-G7
-    gap: First-cut BRD; which sections may still change is not stated
-    expected_checks: [L-05]
+  - {id: N1-G1, gap: "Rules R1 (score >= 720) and R2 (thin file below 700 up to 50,000) conflict; 700-719 undefined; test case 3 contradicts R2", expected_checks: [EXT, RUL-01, RUL-03, GEN-02]}
+  - {id: N1-G2, gap: "Pricing grid band C at 28% is outside the 14-26% rate band", expected_checks: [CON-01, GEN-10]}
+  - {id: N1-G3, gap: "Documentation charge of 499 is in the fee table but not on the KFS", expected_checks: [CON-02, GEN-11]}
+  - {id: N1-G4, gap: "Harbour Bank's 5% share is below minimum retention; KFS shows only Northern Arc, not the blended rate and both lenders", expected_checks: [CON-09, CON-10, GEN-24]}
+  - {id: N1-G5, gap: "DLG of 8% is above the regulatory cap", expected_checks: [CON-06, COMP-05]}
+  - {id: N1-G6, gap: "Daily cap (5 crore) is above the monthly cap (4 crore)", expected_checks: [CON-07, GEN-22]}
+  - {id: N1-G7, gap: "Cooling-off of 1 day is below the minimum for 3-24 month loans", expected_checks: [CON-03, COMP-03]}
+  - {id: N1-G8, gap: "Maple collects EMIs into its own nodal account and remits weekly (should be escrow); reconciliation only monthly", expected_checks: [GEN-19, GEN-20]}
+  - {id: N1-G9, gap: "Disbursement waits for SMS delivery confirmation", expected_checks: [GEN-06, L-01]}
+  - {id: N1-G10, gap: "Non-standard field names, no tenure field, no idempotency key, sample payload 'later'", expected_checks: [API-01, GEN-03]}
+  - {id: N1-G11, gap: "KYC 'as per norms' when CKYC not found; no method, evidence or fallback", expected_checks: [GEN-04]}
+  - {id: N1-G12, gap: "Write-off rule uses data that is neither sent nor stated as fetched", expected_checks: [RUL-04]}
+  - {id: N1-G13, gap: "No peak volume or request limit; no grievance officer named; no LSP disclosure; data protection 'as per agreement'", expected_checks: [GEN-05, COMP-04, COMP-07, COMP-06, GEN-08]}
+  - {id: N1-G14, gap: "Mandate set up up to 7 days after disbursement, and mandate stage placed after disbursement", expected_checks: [GEN-17, DIF-02]}
+  - {id: N1-G15, gap: "First-cut BRD; open sections not listed", expected_checks: [L-05]}
 N2-bazaar-one:
-  - id: N2-G1
-    gap: "'Real-time' is not a decision-time target"
-    expected_checks: [CF-02]
-  - id: N2-G2
-    gap: Cancellation after EMI 1 and deduction rules not covered; refund before EMI 1 only
-    expected_checks: [CF-06]
-  - id: N2-G3
-    gap: Split shipments financed per shipment - partial disbursement unclear
-    expected_checks: [CF-07]
-  - id: N2-G4
-    gap: Booking waits for the email to be sent (repeats a past incident)
-    expected_checks: [CF-08, L-02]
-  - id: N2-G5
-    gap: Consent covers only the bureau check; KFS, loan consent and cooling-off missing
-    expected_checks: [COMP-01, COMP-02, COMP-03]
-  - id: N2-G6
-    gap: No KYC fallback if the vendor is down
-    expected_checks: [CF-04]
-  - id: N2-G7
-    gap: Unknown field cart_value; new-to-credit rule has no defined field
-    expected_checks: [API-01, EXT]
+  - {id: N2-G1, gap: "'Real-time' is not a decision-time target; eligibility response time and timeout behaviour not defined", expected_checks: [CF-01]}
+  - {id: N2-G2, gap: "Cancellation covered only before EMI 1; after EMI 1, returns and deductions missing", expected_checks: [CF-04]}
+  - {id: N2-G3, gap: "Split shipments financed per shipment: partial disbursement and partial refunds unclear", expected_checks: [CF-05]}
+  - {id: N2-G4, gap: "Booking waits for the agreement email to be sent (repeats a past incident)", expected_checks: [GEN-06, L-02]}
+  - {id: N2-G5, gap: "KFS shown only in the agreement PDF after e-sign, i.e. after acceptance; cooling-off not specified", expected_checks: [COMP-01, COMP-03, CON-03]}
+  - {id: N2-G6, gap: "Consent covers only the bureau check; KYC and data-sharing consent and evidence missing", expected_checks: [COMP-02]}
+  - {id: N2-G7, gap: "Single KYC vendor with no fallback", expected_checks: [GEN-04, GEN-28]}
+  - {id: N2-G8, gap: "P2 Instant cash is a personal loan but is paid to a wallet settlement account (merchant payout) and has subvention", expected_checks: [CON-04]}
+  - {id: N2-G9, gap: "Sale-day cap of 10x daily has no start or end date; 10x daily for two days exceeds the monthly cap", expected_checks: [CON-08, CF-03, GEN-22]}
+  - {id: N2-G10, gap: "Subvention settled monthly net of commission; shortfall handling missing", expected_checks: [CF-06, GEN-23]}
+  - {id: N2-G11, gap: "Polling every 1 second on top of webhooks; webhook signing and retries not defined", expected_checks: [GEN-12]}
+  - {id: N2-G12, gap: "Unknown field cart_value; no idempotency key; new-to-credit has no identifying field", expected_checks: [API-01, GEN-03, EXT]}
+  - {id: N2-G13, gap: "Order is confirmed only after disbursement confirmation, but merchant settlement is T+1", expected_checks: [CF-07, GEN-01]}
+  - {id: N2-G14, gap: "Complaints go to Bazaar One customer care; Northern Arc grievance officer and timelines missing", expected_checks: [COMP-04]}
 N3-riverbank-kirana:
-  - id: N3-G1
-    gap: Borrower is a business (store), but the rules use individual income and bureau; product type mixes individual and business checks
-    expected_checks: [DO-12, EXT]
-  - id: N3-G2
-    gap: Duplicate handling for repeated loan IDs across daily files not defined
-    expected_checks: [DO-11]
-  - id: N3-G3
-    gap: Loss guarantee 'as per the agreement' - percentage not stated
-    expected_checks: [DO-08, COMP-05]
-  - id: N3-G4
-    gap: CKYC not available for all owners; KYC evidence gap
-    expected_checks: [DO-04]
-  - id: N3-G5
-    gap: Rule fields (monthly_income, bureau score) not in the file columns
-    expected_checks: [RUL-04, API-01]
-  - id: N3-G6
-    gap: No grievance officer or data-protection details
-    expected_checks: [COMP-04, COMP-06]
-  - id: N3-G7
-    gap: No failure handling for rejected rows or late files; no file-level checks
-    expected_checks: [DO-06, L-03]
+  - {id: N3-G1, gap: "Borrower is a business (store) but rules use the owner's income and bureau; GST/Udyam only above 1 lakh", expected_checks: [DO-04, EXT, GEN-09]}
+  - {id: N3-G2, gap: "Pool criteria missing: holding period, retention by Riverbank, DPD at purchase, concentration limits", expected_checks: [DO-03]}
+  - {id: N3-G3, gap: "No duplicate handling for loan IDs repeated across daily files", expected_checks: [DO-02]}
+  - {id: N3-G4, gap: "Loss guarantee 'as per the agreement': form, % and invocation missing", expected_checks: [GEN-21, COMP-05]}
+  - {id: N3-G5, gap: "CKYC not available for all owners; KYC evidence and Northern Arc's KYC obligation unclear", expected_checks: [GEN-04]}
+  - {id: N3-G6, gap: "Rule field monthly_income is not in the file columns", expected_checks: [RUL-04, API-01]}
+  - {id: N3-G7, gap: "Collections remitted weekly to a current account, not escrow; buyer cash flows normally monthly; reconciliation only monthly", expected_checks: [GEN-19, GEN-20, DO-03]}
+  - {id: N3-G8, gap: "No grievance or data-protection section", expected_checks: [COMP-04, COMP-06]}
+  - {id: N3-G9, gap: "No process for rejected rows or late files; Excel and CSV both allowed without column formats", expected_checks: [DO-01, L-03, GEN-03]}
+  - {id: N3-G10, gap: "Loans disbursed to the distributor, not the borrower; Northern Arc's view of end use and borrower account not stated", expected_checks: [DO-05]}
+  - {id: N3-G11, gap: "No monthly cap; no peak or file-size limits agreed", expected_checks: [GEN-22, GEN-05]}

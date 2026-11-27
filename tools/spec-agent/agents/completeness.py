@@ -17,9 +17,12 @@ Return: {"items": [{"id": "...", "status": "covered|partial|missing", "evidence"
 
 
 def run(brd_text: str, checklist_name: str) -> dict:
-    with open(f"context/checklists/{checklist_name}.yaml") as f:
-        checklist = yaml.safe_load(f)
-    result = ask_json(SYSTEM, f"CHECKLIST:\n{yaml.safe_dump(checklist, sort_keys=False)}\n\nBRD:\n{brd_text}", 6000)
+    names = ["common", checklist_name] if checklist_name in ("do", "cf") else [checklist_name]
+    checklist = []
+    for n in names:
+        with open(f"context/checklists/{n}.yaml") as f:
+            checklist += yaml.safe_load(f)
+    result = ask_json(SYSTEM, f"CHECKLIST:\n{yaml.safe_dump(checklist, sort_keys=False)}\n\nBRD:\n{brd_text}", 12000)
     meta = {c["id"]: c for c in checklist}
     for item in result.get("items", []):
         c = meta.get(item.get("id"), {})

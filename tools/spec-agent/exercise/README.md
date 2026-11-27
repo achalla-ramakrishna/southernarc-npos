@@ -11,7 +11,8 @@ heard in discovery, not on any real partner's documents.
 
 | Path | What it is |
 | --- | --- |
-| `brd-template.md` | The BRD structure we want partners' BRDs to follow, mapped to checklist items |
+| `brd-content-catalogue.md` | What a partner BRD must state, for each of the 84 use cases (UP-01 to UP-13) |
+| `brd-template.md` | The 20-section BRD structure built from the catalogue, mapped to checklist items |
 | `agents.md` | Each agent's scope, method, and how it explains a gap |
 | `brds/past/` | 3 past BRDs (P1–P3) for partners now live. Something went wrong after go-live for each |
 | `brds/new/` | 3 new BRDs (N1–N3) waiting for review |
@@ -47,18 +48,19 @@ cp .env.example .env        # put your AI API key in ANTHROPIC_API_KEY; Jira val
 
 Only synthetic data is used, so a personal API key is fine for this exercise.
 
-## Step 2: Manual review (reviewers, about 30 minutes per BRD)
+## Step 2: Manual review (reviewers, about 45–60 minutes per BRD)
 
 1. Read `brd-template.md` and skim `agents.md` (10 minutes, once).
-2. For each BRD, open the BRD and its risk test cases. Note your start time.
+2. For each BRD, open the BRD and its risk test cases. Note your start time. Use the catalogue as
+   your checklist: a real BRD review covers all twenty sections, not only the credit rules.
 3. Write each gap as one row in `manual_review/<id>.csv`:
    - `section`: where in the BRD (or "missing")
    - `finding`: what is wrong, one line
    - `question`: what you would ask the owner
    - `owner`: business, risk, tech or compliance
    - `severity`: high, medium or low
-   - `check`: the checklist or check ID if you can tell (DO-07, CF-06, COMP-01, L-02, RUL-01,
-     API-01, DIF-02, EXT). Optional, but it makes the comparison exact.
+   - `check`: the checklist or check ID if you can tell (GEN-05, DO-01, CF-04, COMP-01, L-02,
+     RUL-01, API-01, CON-06, DIF-02, EXT). Optional, but it makes the comparison exact.
 4. Note how long each BRD took. Do the past BRDs as if they were new: you do not know what went wrong.
 
 If several reviewers take part, give each a copy of the folder, or add a `reviewer` column and merge

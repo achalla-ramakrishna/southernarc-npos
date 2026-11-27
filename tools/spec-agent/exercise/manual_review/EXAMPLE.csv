@@ -1,4 +1,5 @@
 id,section,finding,question,owner,severity,check
-H01,4. Credit rules,Two income rules contradict each other (>= 25000 and <= 20000),Which income rule applies to salary advance?,risk,high,DO-02
-H02,Communication,No failure handling for SMS,If the SMS fails should the loan continue?,tech,high,L-01
-H03,API,salary is not a standard field name,Does salary mean monthly_income (net)?,tech,medium,API-01
+H01,10. Credit policy,R1 (score >= 720) and R2 (thin file below 700) contradict; 700-719 is undefined,Which rule applies to scores 700-719 and what is a thin file?,risk,high,GEN-02
+H02,4.2 Limits,Daily cap is higher than the monthly cap,Which cap is correct?,risk,high,CON-07
+H03,15. Communication,Disbursement waits for SMS delivery,If the SMS fails should the loan still disburse?,tech,high,L-01
+H04,6.2 Fields,salary and acc_no are not standard field names,Does salary mean net monthly income? Is acc_no the disbursement account?,tech,medium,API-01

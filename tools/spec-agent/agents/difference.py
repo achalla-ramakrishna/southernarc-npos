@@ -8,7 +8,19 @@ Return: {"partner": str, "business": "do" or "cf",
 "rules": [{"field": str, "operator": ">=|>|<=|<|==|!=", "value": number or string, "source": "exact BRD quote"}],
 "api_fields": [field names the partner sends],
 "disbursement": str or null, "kyc": str or null,
-"ambiguities": [{"text": "exact BRD quote", "why": "why it can be read more than one way or cannot be turned into a rule"}]}
+"ambiguities": [{"text": "exact BRD quote", "why": "why it can be read more than one way or cannot be turned into a rule"}],
+"program": {"product": str or null, "borrower_type": "individual" or "business" or null, "purchase_finance": true or false,
+  "amount_min": number or null, "amount_max": number or null, "tenures_months": [numbers], "tenure_days": [numbers],
+  "rate_min": number or null, "rate_max": number or null, "pricing_grid": [{"band": str, "rate": number}],
+  "fees": [{"name": str, "basis": str, "amount": str, "gst": true or false or null}],
+  "kfs_charges": [names of charges the BRD says appear on the KFS],
+  "cooling_off_days": number or null, "disbursement_to": "borrower" or "merchant" or "partner" or null,
+  "subvention": true or false or null, "mandate": str or null},
+ "dlg": {"form": str or null, "percent": number or null, "invocation_dpd": number or null},
+ "limits": {"overall": number or null, "daily": number or null, "monthly": number or null, "per_borrower": number or null,
+  "temporary_increases": [{"daily": number or null, "start": str or null, "end": str or null}]},
+ "co_lending": {"co_lender": str or null, "shares": {"lender name": percent}, "blended_rate_in_kfs": true or false or null}}
+All amounts in rupees as plain numbers (1,00,000 -> 100000; 2 crore -> 20000000). Rates in % a year.
 Use these standard names where the meaning matches:
 STAGES: initiate, pan_validation, live_kyc, bureau_check, bre, offer, esign, mandate, disbursement
 FIELDS: {fields}
@@ -22,7 +34,7 @@ Use only what the BRD says; use null or [] when it is not stated."""
 def extract_profile(brd_text: str) -> dict:
     with open("context/contracts/standard_fields.yaml") as f:
         fields = ", ".join(yaml.safe_load(f).keys())
-    return ask_json(EXTRACT.replace("{fields}", fields), brd_text, 4000)
+    return ask_json(EXTRACT.replace("{fields}", fields), brd_text, 8000)
 
 
 def _sets(p: dict):

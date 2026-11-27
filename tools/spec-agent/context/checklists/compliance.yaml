@@ -1,36 +1,49 @@
 - id: COMP-01
   topic: Key facts statement
-  must_cover: KFS shown before acceptance, with APR and all charges
-  ask: Where and when is the KFS shown, and how is acceptance recorded?
+  use_cases: UC-06.02
+  must_cover: Where the KFS is shown, language, APR and all charges, and how acceptance is captured before the loan
+  ask: Where is the KFS shown, in which language, and how is acceptance captured?
   owner: compliance
   severity: high
 - id: COMP-02
-  topic: Consent
-  must_cover: Explicit consent for credit check, data sharing and loan terms
-  ask: What consents are captured, by whom, and how are they stored?
+  topic: Consents
+  use_cases: UC-03.08
+  must_cover: Each consent (bureau, KYC, AA, data sharing), who captures it, text version, timestamp, evidence passed, revocation
+  ask: Which consents are captured, by whom, and what evidence do we receive?
   owner: compliance
   severity: high
 - id: COMP-03
   topic: Cooling-off period
-  must_cover: Cooling-off (look-up) period and how a customer exits during it
-  ask: What is the cooling-off period and how can the customer exit?
+  use_cases: UC-08.01 (BR-01.02-03)
+  must_cover: Cooling-off days (at least the regulatory minimum) and how the borrower exits
+  ask: What is the cooling-off period and how can the borrower exit?
   owner: compliance
   severity: high
 - id: COMP-04
   topic: Grievance redressal
-  must_cover: Grievance officer details shown to the customer
-  ask: Where are the grievance officer details shown?
+  use_cases: UC-12.06
+  must_cover: Grievance officer details shown to the borrower, channels, timelines and escalation
+  ask: Who is the grievance officer, and what are the timelines?
   owner: compliance
   severity: high
 - id: COMP-05
-  topic: Loss guarantee limits
-  must_cover: Loss guarantee within regulatory limits
-  ask: Is the loss guarantee within the regulatory limit?
+  topic: Loss guarantee within the cap
+  use_cases: UC-01.04 (BR-01.04-01)
+  must_cover: DLG stated as a % within the regulatory cap and in an allowed form
+  ask: Is the DLG within the regulatory cap and in an allowed form?
   owner: compliance
   severity: high
 - id: COMP-06
-  topic: Data protection (DPDP Act)
-  must_cover: Data collected is limited to purpose, with consent and retention period
-  ask: Which customer data is collected, why, and how long is it kept?
+  topic: Data protection
+  use_cases: DPDP Act
+  must_cover: Data collected, purpose, retention, and sharing with the partner
+  ask: Which data is collected, why, and how long is it kept?
   owner: compliance
   severity: high
+- id: COMP-07
+  topic: LSP and DLA disclosure
+  use_cases: UC-12.07
+  must_cover: LSP and DLA names and URLs to be disclosed on Northern Arc's website
+  ask: Which LSP and DLA details must be published?
+  owner: compliance
+  severity: medium

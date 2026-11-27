@@ -1,48 +1,48 @@
 P1-orchid-wages:
   - id: P1-K1
-    issue: No request limit agreed; partner hit the limit on day two and loans failed
-    expected_checks: [DO-07, L-06]
+    issue: No request limit or peak volume agreed; month-end peak hit the limit on day two and loans failed
+    expected_checks: [GEN-05, L-06]
   - id: P1-K2
-    issue: SMS gateway failure after sanction stopped loans whose checks had passed
-    expected_checks: [DO-09, L-01]
+    issue: SMS sent before disbursement failed at the gateway and stopped loans whose checks had passed
+    expected_checks: [GEN-06, L-01]
   - id: P1-K3
     issue: Risk team's upper age limit was 58, BRD said 55; eligible customers aged 56-58 were rejected
     expected_checks: [RUL-03]
   - id: P1-K4
-    issue: monthly_income arrived as text ("25,000") in production; validation failed
-    expected_checks: [DO-03, L-03]
+    issue: Field formats were not stated; monthly_income arrived as text ("25,000") and validation failed
+    expected_checks: [GEN-03, L-03]
   - id: P1-K5
-    issue: KFS and cooling-off period not specified; compliance raised it after go-live
+    issue: KFS location and cooling-off period never specified; compliance raised it after go-live
     expected_checks: [COMP-01, COMP-03]
 P2-lumen-pay:
   - id: P2-K1
-    issue: Refund after EMI 1 not defined; cancellations handled manually for three weeks
-    expected_checks: [CF-06]
+    issue: Cancellations after disbursement (before and after EMI 1) not defined; handled manually for three weeks
+    expected_checks: [CF-04]
   - id: P2-K2
     issue: Confirmation email failure blocked loan booking
-    expected_checks: [CF-08, L-02]
+    expected_checks: [GEN-06, L-02]
   - id: P2-K3
     issue: Decisions took 18-25 s, beyond the checkout window; no target was agreed
-    expected_checks: [CF-02]
+    expected_checks: [CF-01]
   - id: P2-K4
     issue: KYC vendor outage with no fallback; checkout loans failed for 2 hours
-    expected_checks: [CF-04]
+    expected_checks: [GEN-04, GEN-28]
   - id: P2-K5
-    issue: Sale-day spike was not planned for; volumes were never stated
-    expected_checks: [CF-05, L-06]
+    issue: Sale-day spike not planned; volumes and temporary limits never stated
+    expected_checks: [GEN-05, CF-03, L-06]
 P3-northwind-credit:
   - id: P3-K1
-    issue: Not stated whether bulk files were before or after payout; some loans were paid out twice
-    expected_checks: [DO-06]
+    issue: Not stated whether bulk-file loans were already paid out; some loans were paid out twice
+    expected_checks: [DO-01]
   - id: P3-K2
     issue: The same loan IDs came through both the API and the bulk file
-    expected_checks: [DO-11]
+    expected_checks: [DO-02]
   - id: P3-K3
-    issue: Loss-guarantee percentage not written down; dispute at the first monthly reconciliation
-    expected_checks: [DO-08, COMP-05]
+    issue: Loss-guarantee percentage, invocation trigger and timeline not written down; dispute at the first claim
+    expected_checks: [GEN-21, COMP-05]
   - id: P3-K4
     issue: Dates in the Excel file used a different format from the API; file rows were rejected
-    expected_checks: [DO-06, L-03]
+    expected_checks: [DO-01, GEN-03, L-03]
   - id: P3-K5
-    issue: Peak volume and request limit never agreed; throttling during month-end
-    expected_checks: [DO-07, L-06]
+    issue: Daily and monthly caps and the request limit never agreed; throttling during month-end
+    expected_checks: [GEN-05, GEN-22, L-06]

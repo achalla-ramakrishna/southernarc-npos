@@ -1,54 +1,49 @@
 - id: CF-01
-  topic: Journey stages
-  must_cover: Every stage inside the checkout journey, in order
-  ask: Which stages run during checkout, and in what order?
+  topic: Decision time and eligibility call
+  use_cases: UC-03.02
+  must_cover: Decision-time target within the checkout window, eligibility call response time, and what the partner shows on timeout
+  ask: What is the decision-time target, and what happens if we exceed it?
   owner: tech
-  severity: medium
+  severity: high
 - id: CF-02
-  topic: Decision time
-  must_cover: Maximum time to give a decision (target 10-15 seconds) and behaviour on timeout
-  ask: What is the maximum decision time, and what happens if we exceed it?
-  owner: tech
-  severity: high
-- id: CF-03
-  topic: Credit rules (BRE)
-  must_cover: Each rule with field, operator and threshold
-  ask: What are the exact thresholds for this channel?
+  topic: Pre-approved limits
+  use_cases: UC-05.08
+  must_cover: Whether limits are pre-approved, how often refreshed, and how long they stay valid
+  ask: Are limits pre-approved? How often are they refreshed?
   owner: risk
-  severity: high
-- id: CF-04
-  topic: Live KYC
-  must_cover: KYC method, vendor and fallback if the KYC vendor is down
-  ask: Which KYC method and vendor are used, and what is the fallback?
-  owner: tech
-  severity: high
-- id: CF-05
-  topic: Peak volumes
-  must_cover: Expected volume on sale days and normal days, and the request limit
-  ask: What volume do you expect on sale days?
+  severity: medium
+- id: CF-03
+  topic: Sale-day readiness
+  use_cases: UC-01.04 A3, UC-13.05
+  must_cover: Sale-day peak volumes and temporary limit increases with start and end dates
+  ask: What is the sale-day peak, and what temporary limits apply, until when?
   owner: business
   severity: high
+- id: CF-04
+  topic: Cancellations and returns
+  use_cases: UC-08.02
+  must_cover: Cancellation or return before and after EMI 1, deductions, refund timeline, reversal of lender shares
+  ask: What happens to the loan when the order is cancelled before and after EMI 1, and what is deducted?
+  owner: business
+  severity: high
+- id: CF-05
+  topic: Partial refunds and split shipments
+  use_cases: UC-08.03
+  must_cover: Partial refund as part-prepayment, schedule recalculation, split shipments
+  ask: How are partial refunds and split shipments handled?
+  owner: business
+  severity: medium
 - id: CF-06
-  topic: Refunds and cancellations
-  must_cover: Cancellation before and after EMI 1, deduction rules, refund timelines
-  ask: What happens to the loan if the order is cancelled before or after EMI 1, and what is deducted?
+  topic: Subvention
+  use_cases: UC-08.04, UC-01.06
+  must_cover: Who pays subvention for no-cost EMI, when, and how shortfalls are handled
+  ask: Who pays the subvention, when, and what if it is short?
   owner: business
   severity: high
 - id: CF-07
-  topic: Partial disbursement
-  must_cover: When partial disbursement happens and how the loan amount is adjusted
-  ask: When can a disbursement be partial, and how is the loan adjusted?
+  topic: Merchant payout
+  use_cases: UC-07.03 (BR-01.02-04)
+  must_cover: Merchant settlement account, timing, order reference, payout failure handling
+  ask: Which account is paid, when, against which order reference?
   owner: business
-  severity: medium
-- id: CF-08
-  topic: Customer communication
-  must_cover: Messages sent and what happens if sending fails
-  ask: If a confirmation email or SMS fails, should loan booking continue?
-  owner: tech
   severity: high
-- id: CF-09
-  topic: Test cases
-  must_cover: Business test cases including timeouts, refunds and cancellations
-  ask: Please add test cases for timeouts, refunds and cancellations.
-  owner: business
-  severity: medium

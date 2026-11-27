@@ -1,0 +1,203 @@
+- id: GEN-01
+  topic: Journey stages
+  use_cases: UC-03.01
+  must_cover: Every stage from application to disbursement, in order, with the owner of each (partner or Northern Arc)
+  ask: Which stages does this partner need, in what order, and who owns each?
+  owner: tech
+  severity: medium
+- id: GEN-02
+  topic: Credit rules
+  use_cases: UC-02.01, UC-05.03
+  must_cover: Each rule as field, operator, value, scope (all or a segment) and type (knockout, score, limit); no prose rules; bands that do not overlap or leave gaps
+  ask: Please give each rule as field, operator, value and scope; which segment does each apply to?
+  owner: risk
+  severity: high
+- id: GEN-03
+  topic: API fields and payloads
+  use_cases: UC-03.01
+  must_cover: Every field sent with format and mandatory flag, a sample payload, and an idempotency key
+  ask: Please share the field list with formats and a sample payload; what is the idempotency key?
+  owner: tech
+  severity: high
+- id: GEN-04
+  topic: KYC and fallback
+  use_cases: UC-04.01-04.04
+  must_cover: KYC method, who performs it, evidence passed to Northern Arc, and the fallback if the KYC vendor is down
+  ask: What KYC is done, by whom, what evidence do we receive, and what is the fallback?
+  owner: compliance
+  severity: high
+- id: GEN-05
+  topic: Volumes and request limit
+  use_cases: UC-13.05
+  must_cover: Expected loans per day, peak per minute, and the request limit at go-live
+  ask: What are the daily and peak volumes, and what request limit should be set at go-live?
+  owner: business
+  severity: high
+- id: GEN-06
+  topic: Communication and failure handling
+  use_cases: UC-11.03
+  must_cover: 'Messages sent, by whom, and for each: whether a failed message blocks the loan'
+  ask: Which messages are sent, by whom, and does a failure block the loan?
+  owner: tech
+  severity: high
+- id: GEN-07
+  topic: Business test cases
+  use_cases: UC-13.03
+  must_cover: Positive, negative and failure test cases (rejections, timeouts, bad data)
+  ask: Please add negative and failure test cases.
+  owner: business
+  severity: medium
+- id: GEN-08
+  topic: Partner profile and regulatory status
+  use_cases: UC-01.01, UC-12.07
+  must_cover: Legal details, RBI-regulated or not, LSP role, DLA names and URLs, data storage location, named contacts, agreement key terms
+  ask: Is the partner an LSP? Which DLAs, where is data stored, and who are the grievance and nodal officers?
+  owner: compliance
+  severity: high
+- id: GEN-09
+  topic: Product and loan parameters
+  use_cases: UC-01.02
+  must_cover: Product, borrower type (individual or business), amount min-max, tenures, repayment frequency, secured or unsecured
+  ask: What are the product, borrower type, amount and tenure ranges and repayment frequency?
+  owner: business
+  severity: high
+- id: GEN-10
+  topic: Pricing
+  use_cases: UC-01.02 (BR-01.02-01)
+  must_cover: Interest rate band, risk-grade pricing grid inside the band, rate type, subvention (purchase finance only)
+  ask: What is the rate band and pricing grid, and is every grid rate inside the band?
+  owner: business
+  severity: high
+- id: GEN-11
+  topic: Fees and charges
+  use_cases: UC-01.02 (BR-01.02-02)
+  must_cover: Every fee and charge with basis, amount and GST, each mapped to a KFS line
+  ask: Is every fee in the fee table also on the KFS, with GST treatment?
+  owner: compliance
+  severity: high
+- id: GEN-12
+  topic: Status updates and webhooks
+  use_cases: UC-03.06, UC-11.01, UC-11.02
+  must_cover: Webhook events, signature, sequence numbers, retry and replay; polling rules if any
+  ask: Which webhook events, how are they signed and retried, and is polling allowed?
+  owner: tech
+  severity: medium
+- id: GEN-13
+  topic: Environments and credentials
+  use_cases: UC-01.05
+  must_cover: Sandbox and production, authentication method, IP allow-list, webhook URLs, certificate rotation
+  ask: Please share IP addresses, webhook URLs and the authentication method for both environments.
+  owner: tech
+  severity: medium
+- id: GEN-14
+  topic: Dedupe and negative lists
+  use_cases: UC-04.06
+  must_cover: Dedupe keys, sanctions and PEP screening, and what happens on a match
+  ask: How are existing customers and negative-list matches handled?
+  owner: compliance
+  severity: medium
+- id: GEN-15
+  topic: Account validation
+  use_cases: UC-04.05
+  must_cover: Penny drop or equivalent before disbursement or mandate, and the name-match rule
+  ask: How is the disbursement or repayment account validated?
+  owner: tech
+  severity: medium
+- id: GEN-16
+  topic: Refer, deviations and rejection reasons
+  use_cases: UC-02.02, UC-05.05-05.07
+  must_cover: Whether cases can be referred for manual review, deviation limits and approvers, rejection reason codes to the partner
+  ask: Can cases be referred or deviated, who approves, and which rejection reason codes go to the partner?
+  owner: risk
+  severity: medium
+- id: GEN-17
+  topic: Repayment mandate
+  use_cases: UC-07.01
+  must_cover: Mandate type (e-NACH or UPI AutoPay) and whether it is set up before disbursement
+  ask: Which mandate type is used, and must it be active before disbursement?
+  owner: tech
+  severity: high
+- id: GEN-18
+  topic: Disbursement failure
+  use_cases: UC-07.05
+  must_cover: 'What happens when a disbursement fails or is pending: retry, account correction, cancellation, partner notice'
+  ask: What happens when a disbursement fails or stays pending?
+  owner: tech
+  severity: high
+- id: GEN-19
+  topic: Collections and escrow
+  use_cases: UC-09.01, UC-09.02 (BR-01.03-03)
+  must_cover: Who collects, into which account (escrow, not the partner's own account), remittance timing, apportionment
+  ask: Who collects repayments, into which account, and how fast are they remitted?
+  owner: business
+  severity: high
+- id: GEN-20
+  topic: Reconciliation
+  use_cases: UC-09.03-09.05
+  must_cover: Daily reconciliation of disbursements and collections and who owns exceptions
+  ask: How often are disbursements and collections reconciled with the partner, and who owns exceptions?
+  owner: business
+  severity: high
+- id: GEN-21
+  topic: Default loss guarantee
+  use_cases: UC-01.04 (BR-01.04-01, -02)
+  must_cover: DLG form, amount or %, covered programs and period, validity, invocation trigger and timeline, top-up
+  ask: What is the DLG form, %, invocation trigger (DPD) and timeline?
+  owner: business
+  severity: high
+- id: GEN-22
+  topic: Exposure limits
+  use_cases: UC-01.04 (BR-01.04-03, -05)
+  must_cover: Overall, per program, daily and monthly caps, per-borrower maximum, alert thresholds, temporary increases with end dates
+  ask: What are the overall, daily and monthly limits, and when do temporary increases end?
+  owner: risk
+  severity: high
+- id: GEN-23
+  topic: Commercials and settlement
+  use_cases: UC-01.06, UC-09.07
+  must_cover: Sourcing fees, commissions, subvention terms, settlement frequency
+  ask: What fees or commissions are paid, and how often are they settled?
+  owner: business
+  severity: medium
+- id: GEN-24
+  topic: Co-lending arrangement
+  use_cases: UC-01.03 (BR-01.03-01..06)
+  must_cover: 'If co-lent: co-lender, model, shares and minimum retention, rates and blended rate, both credit policies, limits, escrow, apportionment'
+  ask: Is this loan co-lent? If so, shares, retention, blended rate and escrow?
+  owner: business
+  severity: high
+- id: GEN-25
+  topic: Reporting
+  use_cases: UC-12.01, UC-12.04
+  must_cover: Bureau reporting owner and frequency, partner MIS reports
+  ask: Who reports to bureaus, and which MIS reports does the partner need?
+  owner: business
+  severity: low
+- id: GEN-26
+  topic: Suspension and offboarding
+  use_cases: UC-01.07
+  must_cover: Triggers for suspending new business and what continues
+  ask: When can new business be stopped, and what continues for existing loans?
+  owner: business
+  severity: low
+- id: GEN-27
+  topic: Release and go-live
+  use_cases: UC-13.03, BR-01.01-06
+  must_cover: UAT plan, closed-user-group pilot, release criteria, sign-off owners, go-live date
+  ask: What are the go-live criteria and who signs off?
+  owner: tech
+  severity: high
+- id: GEN-28
+  topic: External vendors and fallbacks
+  use_cases: UC-13.04
+  must_cover: KYC, bureau, e-sign, SMS vendors with timeouts and fallbacks
+  ask: Which vendors are used, with what timeouts and fallbacks?
+  owner: tech
+  severity: medium
+- id: GEN-29
+  topic: Application expiry and withdrawal
+  use_cases: UC-03.07
+  must_cover: Time after which idle applications expire, and how withdrawal works
+  ask: When do idle applications expire, and how does the partner withdraw one?
+  owner: tech
+  severity: low
