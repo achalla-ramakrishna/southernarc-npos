@@ -1,0 +1,54 @@
+- id: CF-01
+  topic: Journey stages
+  must_cover: Every stage inside the checkout journey, in order
+  ask: Which stages run during checkout, and in what order?
+  owner: tech
+  severity: medium
+- id: CF-02
+  topic: Decision time
+  must_cover: Maximum time to give a decision (target 10-15 seconds) and behaviour on timeout
+  ask: What is the maximum decision time, and what happens if we exceed it?
+  owner: tech
+  severity: high
+- id: CF-03
+  topic: Credit rules (BRE)
+  must_cover: Each rule with field, operator and threshold
+  ask: What are the exact thresholds for this channel?
+  owner: risk
+  severity: high
+- id: CF-04
+  topic: Live KYC
+  must_cover: KYC method, vendor and fallback if the KYC vendor is down
+  ask: Which KYC method and vendor are used, and what is the fallback?
+  owner: tech
+  severity: high
+- id: CF-05
+  topic: Peak volumes
+  must_cover: Expected volume on sale days and normal days, and the request limit
+  ask: What volume do you expect on sale days?
+  owner: business
+  severity: high
+- id: CF-06
+  topic: Refunds and cancellations
+  must_cover: Cancellation before and after EMI 1, deduction rules, refund timelines
+  ask: What happens to the loan if the order is cancelled before or after EMI 1, and what is deducted?
+  owner: business
+  severity: high
+- id: CF-07
+  topic: Partial disbursement
+  must_cover: When partial disbursement happens and how the loan amount is adjusted
+  ask: When can a disbursement be partial, and how is the loan adjusted?
+  owner: business
+  severity: medium
+- id: CF-08
+  topic: Customer communication
+  must_cover: Messages sent and what happens if sending fails
+  ask: If a confirmation email or SMS fails, should loan booking continue?
+  owner: tech
+  severity: high
+- id: CF-09
+  topic: Test cases
+  must_cover: Business test cases including timeouts, refunds and cancellations
+  ask: Please add test cases for timeouts, refunds and cancellations.
+  owner: business
+  severity: medium

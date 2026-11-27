@@ -1,0 +1,4 @@
+id,section,finding,question,owner,severity,check
+H01,4. Credit rules,Two income rules contradict each other (>= 25000 and <= 20000),Which income rule applies to salary advance?,risk,high,DO-02
+H02,Communication,No failure handling for SMS,If the SMS fails should the loan continue?,tech,high,L-01
+H03,API,salary is not a standard field name,Does salary mean monthly_income (net)?,tech,medium,API-01

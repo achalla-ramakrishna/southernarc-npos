@@ -1,0 +1,72 @@
+- id: DO-01
+  topic: Journey stages
+  must_cover: Every stage from application to disbursement, in order
+  ask: Which stages does this partner need, and in what order?
+  owner: tech
+  severity: medium
+- id: DO-02
+  topic: Credit rules (BRE)
+  must_cover: Each rule with field, operator and threshold; who owns it (risk team)
+  ask: What are the exact thresholds, and which rules are partner-specific?
+  owner: risk
+  severity: high
+- id: DO-03
+  topic: API fields
+  must_cover: Fields the partner sends, with format and whether mandatory
+  ask: Please share a sample request payload for each API.
+  owner: tech
+  severity: high
+- id: DO-04
+  topic: KYC
+  must_cover: Whether customers arrive already KYC'd, and the evidence passed to us
+  ask: What KYC has the partner done, and what proof do we receive?
+  owner: compliance
+  severity: high
+- id: DO-05
+  topic: Disbursement
+  must_cover: Who pays out, to which account, and the payout validation (penny drop)
+  ask: Who disburses, and how is the beneficiary account validated?
+  owner: business
+  severity: high
+- id: DO-06
+  topic: Bulk upload
+  must_cover: Whether bulk files are used, file format, size, frequency, before or after payout
+  ask: Will the partner send bulk files? Before or after payout?
+  owner: business
+  severity: high
+- id: DO-07
+  topic: Volumes and limits
+  must_cover: Expected loans per day and at peak, and the request limit
+  ask: What are the expected daily and peak volumes?
+  owner: business
+  severity: high
+- id: DO-08
+  topic: Loss guarantee and money flow
+  must_cover: FLDG/DLG percentage, collections and remittance, reconciliation frequency
+  ask: What is the loss-guarantee arrangement and how is money reconciled?
+  owner: business
+  severity: high
+- id: DO-09
+  topic: Customer communication
+  must_cover: SMS/email sent, by whom, and what happens if sending fails
+  ask: If an SMS or email fails, should the loan continue?
+  owner: tech
+  severity: high
+- id: DO-10
+  topic: Test cases
+  must_cover: Business test cases, including negative cases
+  ask: Please add negative test cases (rejections, timeouts, bad data).
+  owner: business
+  severity: medium
+- id: DO-11
+  topic: Duplicates and re-submission
+  must_cover: How a repeated loan (same partner loan ID) is detected across API and bulk files, and what happens to it
+  ask: How do we detect and handle the same loan sent twice (API or file)?
+  owner: tech
+  severity: high
+- id: DO-12
+  topic: Product and borrower type
+  must_cover: Product (personal loan, salary advance, business loan), borrower type (individual or business) and ticket size and tenure ranges
+  ask: Is this a loan to individuals or to businesses, and what are the ticket size and tenure ranges?
+  owner: business
+  severity: high

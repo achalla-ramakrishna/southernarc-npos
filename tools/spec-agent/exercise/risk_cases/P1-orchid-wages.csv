@@ -1,0 +1,6 @@
+case_id,bureau_score,age,monthly_income,expected
+T1,700,30,30000,approve
+T2,600,30,30000,reject
+T3,700,57,30000,approve
+T4,700,59,30000,reject
+T5,700,30,12000,reject

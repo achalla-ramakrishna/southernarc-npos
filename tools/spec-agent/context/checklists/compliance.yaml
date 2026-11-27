@@ -1,0 +1,36 @@
+- id: COMP-01
+  topic: Key facts statement
+  must_cover: KFS shown before acceptance, with APR and all charges
+  ask: Where and when is the KFS shown, and how is acceptance recorded?
+  owner: compliance
+  severity: high
+- id: COMP-02
+  topic: Consent
+  must_cover: Explicit consent for credit check, data sharing and loan terms
+  ask: What consents are captured, by whom, and how are they stored?
+  owner: compliance
+  severity: high
+- id: COMP-03
+  topic: Cooling-off period
+  must_cover: Cooling-off (look-up) period and how a customer exits during it
+  ask: What is the cooling-off period and how can the customer exit?
+  owner: compliance
+  severity: high
+- id: COMP-04
+  topic: Grievance redressal
+  must_cover: Grievance officer details shown to the customer
+  ask: Where are the grievance officer details shown?
+  owner: compliance
+  severity: high
+- id: COMP-05
+  topic: Loss guarantee limits
+  must_cover: Loss guarantee within regulatory limits
+  ask: Is the loss guarantee within the regulatory limit?
+  owner: compliance
+  severity: high
+- id: COMP-06
+  topic: Data protection (DPDP Act)
+  must_cover: Data collected is limited to purpose, with consent and retention period
+  ask: Which customer data is collected, why, and how long is it kept?
+  owner: compliance
+  severity: high

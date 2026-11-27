@@ -1,0 +1,7 @@
+# id: file, business (do or cf), set (past or new), risk test cases
+P1-orchid-wages:     {file: brds/past/P1-orchid-wages.md,     business: do, set: past, risk_cases: risk_cases/P1-orchid-wages.csv}
+P2-lumen-pay:        {file: brds/past/P2-lumen-pay.md,        business: cf, set: past, risk_cases: risk_cases/P2-lumen-pay.csv}
+P3-northwind-credit: {file: brds/past/P3-northwind-credit.md, business: do, set: past, risk_cases: risk_cases/P3-northwind-credit.csv}
+N1-maple-finserv:    {file: brds/new/N1-maple-finserv.md,     business: do, set: new,  risk_cases: risk_cases/N1-maple-finserv.csv}
+N2-bazaar-one:       {file: brds/new/N2-bazaar-one.md,        business: cf, set: new,  risk_cases: risk_cases/N2-bazaar-one.csv}
+N3-riverbank-kirana: {file: brds/new/N3-riverbank-kirana.md,  business: do, set: new,  risk_cases: risk_cases/N3-riverbank-kirana.csv}

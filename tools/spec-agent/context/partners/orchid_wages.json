@@ -1,0 +1,15 @@
+{
+  "partner": "Orchid Wages",
+  "business": "do",
+  "note": "Fictional live partner used for the exercise. Values are illustrative.",
+  "stages": ["initiate", "pan_validation", "bureau_check", "bre", "offer", "esign", "mandate", "disbursement"],
+  "rules": [
+    {"field": "bureau_score", "operator": ">=", "value": 650},
+    {"field": "age", "operator": ">=", "value": 21},
+    {"field": "age", "operator": "<=", "value": 58},
+    {"field": "monthly_income", "operator": ">=", "value": 15000}
+  ],
+  "api_fields": ["loan_id", "pan", "name", "dob", "gender", "mobile", "monthly_income", "loan_amount", "tenure_months", "bank_account", "ifsc", "ckyc_number"],
+  "disbursement": "Northern Arc to customer account after penny drop",
+  "kyc": "Partner-completed KYC, CKYC number passed"
+}

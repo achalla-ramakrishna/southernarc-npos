@@ -1,0 +1,16 @@
+{
+  "partner": "Northwind Credit",
+  "business": "do",
+  "note": "Fictional live partner used for the exercise. Values are illustrative.",
+  "stages": ["initiate", "pan_validation", "bureau_check", "bre", "offer", "esign", "mandate", "disbursement"],
+  "rules": [
+    {"field": "bureau_score", "operator": ">=", "value": 700},
+    {"field": "age", "operator": ">=", "value": 23},
+    {"field": "age", "operator": "<=", "value": 60},
+    {"field": "monthly_income", "operator": ">=", "value": 20000},
+    {"field": "dpd_last_12m", "operator": "==", "value": 0}
+  ],
+  "api_fields": ["loan_id", "pan", "name", "dob", "mobile", "monthly_income", "loan_amount", "tenure_months", "bank_account", "ifsc", "ckyc_number"],
+  "disbursement": "Partner disburses; Northern Arc takes loans on its books via bulk file",
+  "kyc": "Partner-completed KYC, CKYC number passed"
+}

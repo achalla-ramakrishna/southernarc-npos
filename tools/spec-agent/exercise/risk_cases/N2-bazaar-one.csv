@@ -1,0 +1,5 @@
+case_id,bureau_score,age,loan_amount,expected
+T1,740,30,20000,approve
+T2,650,30,20000,reject
+T3,740,30,80000,reject
+T4,740,20,20000,reject

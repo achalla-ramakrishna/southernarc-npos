@@ -1,0 +1,7 @@
+anthropic
+requests
+python-dotenv
+pyyaml
+python-docx
+pypdf
+streamlit

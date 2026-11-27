@@ -1,0 +1,15 @@
+{
+  "partner": "Lumen Pay",
+  "business": "cf",
+  "note": "Fictional live partner used for the exercise. Values are illustrative.",
+  "stages": ["initiate", "live_kyc", "bureau_check", "bre", "offer", "esign", "disbursement"],
+  "rules": [
+    {"field": "bureau_score", "operator": ">=", "value": 680},
+    {"field": "age", "operator": ">=", "value": 21},
+    {"field": "age", "operator": "<=", "value": 60},
+    {"field": "loan_amount", "operator": "<=", "value": 100000}
+  ],
+  "api_fields": ["loan_id", "pan", "name", "dob", "mobile", "loan_amount", "tenure_months", "order_id", "merchant_id"],
+  "disbursement": "Northern Arc to merchant settlement account",
+  "kyc": "Live KYC at checkout (Aadhaar OKYC), fallback not defined"
+}

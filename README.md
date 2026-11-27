@@ -16,6 +16,8 @@ engagement (CodeWalnut) and the problems seen in discovery.
 | [docs/architecture/platform-overview.md](docs/architecture/platform-overview.md) | Architecture principles, tech stack, module list and build order |
 | [docs/adr/](docs/adr/) | Architecture decision records (platform-wide and per module) |
 | [docs/modules/01-partner-program/](docs/modules/01-partner-program/) | Module 1: Partner and Program Management (scope, domain model) |
+| [docs/notes/northern-arc-agents.md](docs/notes/northern-arc-agents.md) | PRD for the spec agent (requirements validation for DO and convenience finance onboarding) |
+| [tools/spec-agent/](tools/spec-agent/) | Spec agent prototype and the manual review exercise (Python, discovery only) |
 
 ## How we work through each module
 

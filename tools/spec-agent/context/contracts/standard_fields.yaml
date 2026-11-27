@@ -1,0 +1,16 @@
+loan_id:        {type: string, required: true}
+pan:            {type: string, required: true, pattern: "^[A-Z]{5}[0-9]{4}[A-Z]$"}
+name:           {type: string, required: true}
+dob:            {type: date,   required: true}
+gender:         {type: string, required: false}
+mobile:         {type: string, required: true}
+monthly_income: {type: number, required: true}
+loan_amount:    {type: number, required: true}
+tenure_months:  {type: integer, required: true}
+bank_account:   {type: string, required: true}
+ifsc:           {type: string, required: true}
+ckyc_number:    {type: string, required: false}
+order_id:       {type: string, required: false, note: "Convenience finance only"}
+merchant_id:    {type: string, required: false, note: "Convenience finance only"}
+dpd_last_12m:   {type: integer, required: false}
+bureau_score:   {type: integer, required: false, note: "Usually fetched by Northern Arc, not sent by the partner"}

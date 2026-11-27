@@ -1,0 +1,5 @@
+case_id,bureau_score,age,monthly_income,dpd_last_12m,expected
+T1,750,30,40000,0,approve
+T2,650,30,40000,0,reject
+T3,750,30,40000,30,reject
+T4,750,22,40000,0,reject

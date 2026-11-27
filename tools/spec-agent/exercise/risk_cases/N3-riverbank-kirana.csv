@@ -1,0 +1,5 @@
+case_id,bureau_score,monthly_income,loan_amount,store_vintage_months,expected
+T1,700,40000,50000,24,approve
+T2,650,40000,50000,24,reject
+T3,700,40000,50000,6,reject
+T4,700,25000,50000,24,reject

@@ -2,7 +2,7 @@
 
 Nov 27, 2026 · Achalla Rama Krishna
 
-Source document: [PRD in Claude Docs](https://claude.ai/artifact/2vMYP78TkKYJ1fyuEBLxke). Related: the step-by-step build guide and the `spec-agent` prototype code.
+Source document: [PRD in Claude Docs](https://claude.ai/artifact/2vMYP78TkKYJ1fyuEBLxke). Related: the prototype and the manual review exercise in [`tools/spec-agent/`](../../tools/spec-agent/).
 
 ## 1. Summary and problem
 

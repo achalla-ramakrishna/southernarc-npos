@@ -1,0 +1,30 @@
+- id: L-01
+  lesson: A failed SMS stopped loans whose core checks had passed
+  ask: Which steps are essential to book the loan, and which can fail and retry later?
+  owner: tech
+  severity: high
+- id: L-02
+  lesson: A failed confirmation email blocked Juspay loan booking
+  ask: What happens to the loan if the confirmation email fails?
+  owner: tech
+  severity: high
+- id: L-03
+  lesson: A partner changed its data format in production without notice
+  ask: How will format changes be agreed and announced, and what do we do with data that doesn't match?
+  owner: tech
+  severity: high
+- id: L-04
+  lesson: An untested feature reached a production build
+  ask: What are the release criteria for this partner, and who signs off?
+  owner: tech
+  severity: high
+- id: L-05
+  lesson: Requirements changed 2-3 days after the first BRD
+  ask: Is this BRD final? Which sections may still change?
+  owner: business
+  severity: high
+- id: L-06
+  lesson: A partner hit the request limit on day two
+  ask: What request limit should be set at go-live, and what is the expected peak?
+  owner: business
+  severity: high
