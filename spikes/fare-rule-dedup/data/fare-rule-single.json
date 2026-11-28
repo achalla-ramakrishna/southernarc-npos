@@ -1,0 +1,14 @@
+{
+  "ruleId": "NEW-100",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": 1.3,
+  "effectiveFrom": "2026-06-15",
+  "effectiveTo": "2026-07-15",
+  "_expected": "OVERLAPPING_PERIOD with both 2026 ADL-PER J WEB rules"
+}

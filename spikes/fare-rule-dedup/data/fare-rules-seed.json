@@ -1,0 +1,5834 @@
+[
+ {
+  "ruleId": "VA-MFR-0001",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0002",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0003",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0004",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0005",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0006",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0007",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0008",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0009",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0010",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0011",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0012",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0013",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0014",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0015",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0016",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0017",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0018",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0019",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0020",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0021",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0022",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0023",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0024",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0025",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0026",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0027",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0028",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0029",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0030",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0031",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0032",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0033",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0034",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0035",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0036",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0037",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0038",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0039",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0040",
+  "carrier": "VA",
+  "origin": "SYD",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0041",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0042",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0043",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0044",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0045",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0046",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0047",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0048",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0049",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0050",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0051",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0052",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0053",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0054",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0055",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0056",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0057",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0058",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0059",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0060",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0061",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0062",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0063",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0064",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0065",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0066",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0067",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0068",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0069",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0070",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0071",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0072",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0073",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0074",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0075",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0076",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0077",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0078",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0079",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0080",
+  "carrier": "VA",
+  "origin": "MEL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0081",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0082",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0083",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0084",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0085",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0086",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0087",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0088",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0089",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0090",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0091",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0092",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0093",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0094",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0095",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0096",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0097",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0098",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0099",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0100",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0101",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0102",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0103",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0104",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0105",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0106",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0107",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0108",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0109",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0110",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0111",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0112",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0113",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0114",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0115",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0116",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0117",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0118",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0119",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0120",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0121",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0122",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0123",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0124",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0125",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0126",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0127",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0128",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0129",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0130",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0131",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0132",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0133",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0134",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0135",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0136",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0137",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0138",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0139",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0140",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0141",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0142",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0143",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0144",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0145",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0146",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0147",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0148",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0149",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0150",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0151",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0152",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0153",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0154",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0155",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0156",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0157",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0158",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0159",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0160",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0161",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0162",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0163",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0164",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0165",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0166",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0167",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0168",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0169",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0170",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0171",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0172",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0173",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0174",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0175",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0176",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0177",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0178",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0179",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0180",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0181",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0182",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0183",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0184",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0185",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0186",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0187",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0188",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0189",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0190",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0191",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0192",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0193",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0194",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0195",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0196",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0197",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0198",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0199",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0200",
+  "carrier": "VA",
+  "origin": "ADL",
+  "destination": "CBR",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0201",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0202",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0203",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0204",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0205",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0206",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0207",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0208",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "SYD",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0209",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0210",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0211",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0212",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0213",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0214",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0215",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0216",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "MEL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0217",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0218",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0219",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0220",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0221",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0222",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9700"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0223",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9550"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0224",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "BNE",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9400"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0225",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9250"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0226",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9100"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0227",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0950"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0228",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0800"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0229",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0650"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0230",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0500"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0231",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0350"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0232",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "PER",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0233",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0050"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0234",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9900"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0235",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9750"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0236",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9600"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0237",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0238",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9300"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0239",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9150"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-06-30T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0240",
+  "carrier": "VA",
+  "origin": "CBR",
+  "destination": "ADL",
+  "cabin": "J",
+  "pointOfSale": "AU",
+  "channel": "GDS",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "0.9000"
+  },
+  "effectiveFrom": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0241",
+  "carrier": "VA",
+  "origin": "PER",
+  "destination": "DRW",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0850"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "INACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0242",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "OOL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0200"
+  },
+  "effectiveFrom": {
+   "$date": "2026-01-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-12-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ },
+ {
+  "ruleId": "VA-MFR-0243",
+  "carrier": "VA",
+  "origin": "BNE",
+  "destination": "OOL",
+  "cabin": "Y",
+  "pointOfSale": "AU",
+  "channel": "WEB",
+  "currency": "AUD",
+  "conversionRate": {
+   "$numberDecimal": "1.0450"
+  },
+  "effectiveFrom": {
+   "$date": "2026-03-01T00:00:00Z"
+  },
+  "effectiveTo": {
+   "$date": "2026-05-31T00:00:00Z"
+  },
+  "status": "ACTIVE",
+  "createdBy": "seed",
+  "createdAt": {
+   "$date": "2025-11-01T00:00:00Z"
+  }
+ }
+]
