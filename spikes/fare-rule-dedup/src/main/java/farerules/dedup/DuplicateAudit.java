@@ -3,18 +3,21 @@ package farerules.dedup;
 import java.util.ArrayList;
 import java.util.List;
 import org.bson.Document;
+import org.springframework.data.mongodb.core.MongoTemplate;
+import org.springframework.stereotype.Service;
 
 /**
  * Finds duplicates that are already inside the collection (legacy data, or writes that
  * bypassed the check). This is the job aggregation is best at: one pass over the collection,
  * sorted within each market, using the ruleKey index.
  */
-public final class DuplicateAudit {
+@Service
+public class DuplicateAudit {
 
-    private final FareRuleRepository repo;
+    private final MongoTemplate mongo;
 
-    public DuplicateAudit(FareRuleRepository repo) {
-        this.repo = repo;
+    public DuplicateAudit(MongoTemplate mongo) {
+        this.mongo = mongo;
     }
 
     public static List<Document> pipeline() {
@@ -38,8 +41,7 @@ public final class DuplicateAudit {
     }
 
     public List<Document> run() {
-        List<Document> out = new ArrayList<>();
-        repo.rules().aggregate(pipeline()).allowDiskUse(true).into(out);
-        return out;
+        return new ArrayList<>(mongo.aggregate(AggregationChecker.toAggregation(pipeline()),
+                FareRuleRepository.RULES, Document.class).getMappedResults());
     }
 }

@@ -1,6 +1,5 @@
 package farerules.dedup;
 
-import com.mongodb.client.MongoCollection;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.Date;
@@ -8,6 +7,13 @@ import java.util.List;
 import java.util.UUID;
 import org.bson.Document;
 import org.bson.types.Decimal128;
+import org.springframework.data.mongodb.core.MongoTemplate;
+import org.springframework.data.mongodb.core.aggregation.Aggregation;
+import org.springframework.data.mongodb.core.aggregation.AggregationOperation;
+import org.springframework.data.mongodb.core.aggregation.AggregationOptions;
+import org.springframework.data.mongodb.core.query.Criteria;
+import org.springframework.data.mongodb.core.query.Query;
+import org.springframework.stereotype.Service;
 
 /**
  * Duplicate check done entirely on the server with one aggregation pipeline.
@@ -23,13 +29,18 @@ import org.bson.types.Decimal128;
  * </ol>
  * Existing rules never leave the server, which is what makes this worth it for large uploads.
  * The staging rows can also back an "upload, review, confirm" screen.
+ *
+ * <p>The stages are written as raw documents and passed through MongoTemplate. Spring's typed
+ * builders do not cover {@code $lookup} with both localField and a sub-pipeline together with
+ * {@code $top} inside {@code $setWindowFields}, and raw stages match what you run in mongosh.
  */
-public final class AggregationChecker {
+@Service
+public class AggregationChecker {
 
-    private final FareRuleRepository repo;
+    private final MongoTemplate mongo;
 
-    public AggregationChecker(FareRuleRepository repo) {
-        this.repo = repo;
+    public AggregationChecker(MongoTemplate mongo) {
+        this.mongo = mongo;
     }
 
     public CheckReport checkBatch(List<FareRule> batch) {
@@ -37,21 +48,27 @@ public final class AggregationChecker {
         List<Finding> findings = new ArrayList<>();
         List<InBatchDuplicates.Row> rows = DuplicateChecker.validRows(batch, findings);
         String batchId = UUID.randomUUID().toString();
-        MongoCollection<Document> staging = repo.database().getCollection(FareRuleRepository.STAGING);
         try {
-            stage(staging, batchId, rows);
-            for (Document d : staging.aggregate(pipeline(batchId)).allowDiskUse(true)) {
+            stage(batchId, rows);
+            for (Document d : mongo.aggregate(toAggregation(pipeline(batchId)),
+                    FareRuleRepository.STAGING, Document.class)) {
                 findings.addAll(toFindings(d, batch));
             }
         } finally {
-            staging.deleteMany(new Document("batchId", batchId));
+            mongo.remove(Query.query(Criteria.where("batchId").is(batchId)), FareRuleRepository.STAGING);
         }
         findings.sort(Comparator.comparingInt(Finding::rowIndex));
         return new CheckReport("aggregate", batch.size(), (System.nanoTime() - start) / 1_000_000, findings);
     }
 
-    private static void stage(MongoCollection<Document> staging, String batchId,
-                              List<InBatchDuplicates.Row> rows) {
+    static Aggregation toAggregation(List<Document> stages) {
+        List<AggregationOperation> ops = stages.stream()
+                .map(stage -> (AggregationOperation) context -> stage).toList();
+        return Aggregation.newAggregation(ops)
+                .withOptions(AggregationOptions.builder().allowDiskUse(true).build());
+    }
+
+    private void stage(String batchId, List<InBatchDuplicates.Row> rows) {
         Date now = new Date();
         List<Document> docs = new ArrayList<>(Math.min(rows.size(), 10_000));
         for (InBatchDuplicates.Row row : rows) {
@@ -64,12 +81,12 @@ public final class AggregationChecker {
                     .append("effectiveTo", FareRuleRepository.toDate(row.rule().effectiveTo()))
                     .append("createdAt", now));
             if (docs.size() == 10_000) {
-                staging.insertMany(docs);
-                docs.clear();
+                mongo.insert(docs, FareRuleRepository.STAGING);
+                docs = new ArrayList<>(10_000);
             }
         }
         if (!docs.isEmpty()) {
-            staging.insertMany(docs);
+            mongo.insert(docs, FareRuleRepository.STAGING);
         }
     }
 

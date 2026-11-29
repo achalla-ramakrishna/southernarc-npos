@@ -1,6 +1,5 @@
 package farerules.dedup;
 
-import com.mongodb.client.ClientSession;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -9,6 +8,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
+import org.springframework.stereotype.Service;
 
 /**
  * Duplicate check using indexed queries, with the overlap comparison done in Java.
@@ -20,7 +20,8 @@ import java.util.Set;
  *       {@code $in} query per 1,000 distinct markets to fetch only the candidate rules.</li>
  * </ul>
  */
-public final class DuplicateChecker {
+@Service
+public class DuplicateChecker {
 
     private final FareRuleRepository repo;
 
@@ -30,10 +31,6 @@ public final class DuplicateChecker {
 
     /** Checks one rule. Pass the rule's own id as {@code excludeId} when updating it. */
     public Optional<Finding> checkOne(FareRule rule, String excludeId) {
-        return checkOne(null, rule, excludeId);
-    }
-
-    Optional<Finding> checkOne(ClientSession session, FareRule rule, String excludeId) {
         Optional<String> problem = RowValidator.problem(rule);
         if (problem.isPresent()) {
             return Optional.of(Finding.invalid(0, rule, problem.get()));
@@ -42,8 +39,7 @@ public final class DuplicateChecker {
             return Optional.empty(); // inactive rules never take effect, so they cannot clash
         }
         String key = RuleKey.of(rule);
-        List<FareRule> existing = repo.findOverlapping(session, key,
-                rule.effectiveFrom(), rule.effectiveTo(), excludeId);
+        List<FareRule> existing = repo.findOverlapping(key, rule.effectiveFrom(), rule.effectiveTo(), excludeId);
         return existing.isEmpty() ? Optional.empty()
                 : Optional.of(Finding.againstDatabase(0, rule, key, existing));
     }
@@ -53,7 +49,7 @@ public final class DuplicateChecker {
         List<Finding> findings = new ArrayList<>();
         List<InBatchDuplicates.Row> rows = validRows(batch, findings);
         findings.addAll(InBatchDuplicates.find(rows));
-        findings.addAll(againstDatabase(null, rows));
+        findings.addAll(againstDatabase(rows));
         findings.sort(Comparator.comparingInt(Finding::rowIndex));
         return new CheckReport("query", batch.size(), (System.nanoTime() - start) / 1_000_000, findings);
     }
@@ -73,7 +69,7 @@ public final class DuplicateChecker {
         return rows;
     }
 
-    List<Finding> againstDatabase(ClientSession session, List<InBatchDuplicates.Row> rows) {
+    List<Finding> againstDatabase(List<InBatchDuplicates.Row> rows) {
         if (rows.isEmpty()) {
             return List.of();
         }
@@ -85,7 +81,7 @@ public final class DuplicateChecker {
             if (row.rule().effectiveFrom().isBefore(minFrom)) minFrom = row.rule().effectiveFrom();
             if (row.rule().effectiveTo().isAfter(maxTo)) maxTo = row.rule().effectiveTo();
         }
-        Map<String, List<FareRule>> existingByKey = repo.findActiveByKeys(session, keys, minFrom, maxTo);
+        Map<String, List<FareRule>> existingByKey = repo.findActiveByKeys(keys, minFrom, maxTo);
         List<Finding> findings = new ArrayList<>();
         for (InBatchDuplicates.Row row : rows) {
             List<FareRule> overlapping = existingByKey.getOrDefault(row.key(), List.of()).stream()

@@ -1,18 +1,23 @@
 package farerules.dedup;
 
-import com.mongodb.client.MongoClient;
-import com.mongodb.client.MongoDatabase;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
+import org.springframework.context.annotation.Profile;
+import org.springframework.stereotype.Component;
 
 /**
  * Rough timings for both strategies against a generated collection. Not a rigorous
  * benchmark (single run after one warm-up, local server), but enough to see the shape.
+ * Runs only with the "bench" profile, against database farerules_bench.
  */
-final class Bench {
+@Component
+@Profile("bench")
+class Bench implements ApplicationRunner {
 
     private static final String[] PORTS = {
         "SYD", "MEL", "BNE", "PER", "ADL", "CBR", "OOL", "HBA", "CNS", "DRW", "TSV", "LST",
@@ -21,24 +26,33 @@ final class Bench {
     private static final String[] CHANNELS = {"WEB", "GDS", "APP", "CC"};
     private static final String[] POS = {"AU", "NZ", "US", "GB", "SG"};
 
-    private Bench() {}
+    private final FareRuleRepository repo;
+    private final DuplicateChecker query;
+    private final AggregationChecker aggregate;
+    private final DuplicateAudit audit;
 
-    static void run(MongoClient client) {
-        MongoDatabase db = client.getDatabase("farerules_bench");
+    Bench(FareRuleRepository repo, DuplicateChecker query, AggregationChecker aggregate, DuplicateAudit audit) {
+        this.repo = repo;
+        this.query = query;
+        this.aggregate = aggregate;
+        this.audit = audit;
+    }
+
+    @Override
+    public void run(ApplicationArguments args) {
+        var db = repo.template().getDb();
+        if (!db.getName().equals("farerules_bench")) {
+            throw new IllegalStateException("bench drops its database; refusing to run on " + db.getName());
+        }
         db.drop();
-        FareRuleRepository repo = new FareRuleRepository(db);
         repo.ensureIndexes();
 
         int markets = 50_000; // 24*23 routes x 3 cabins x 4 channels x 5 POS = 33,120 max
         List<FareRule> existing = generate(markets, 4, 0);
         for (int i = 0; i < existing.size(); i += 10_000) {
-            repo.rules().insertMany(existing.subList(i, Math.min(i + 10_000, existing.size()))
-                    .stream().map(FareRuleRepository::toDocument).toList());
+            repo.insertAll(existing.subList(i, Math.min(i + 10_000, existing.size())));
         }
-        System.out.printf("Existing ACTIVE rules: %,d%n%n", repo.rules().countDocuments());
-
-        DuplicateChecker query = new DuplicateChecker(repo);
-        AggregationChecker aggregate = new AggregationChecker(repo);
+        System.out.printf("Existing ACTIVE rules: %,d%n%n", db.getCollection(FareRuleRepository.RULES).countDocuments());
 
         // Single-row checks
         Random rnd = new Random(7);
@@ -62,7 +76,7 @@ final class Bench {
                             + a.rejectedCount() + ")");
         }
         long a0 = System.nanoTime();
-        int found = new DuplicateAudit(repo).run().size();
+        int found = audit.run().size();
         System.out.printf("%naudit of whole collection: %d ms, %d duplicates%n", (System.nanoTime() - a0) / 1_000_000, found);
         db.drop();
     }
